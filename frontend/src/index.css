@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+/*
+ * FactoryGPT Theme — "Anodized Foundry & Precision Steel Teal"
+ * Purpose-built industrial AI palette:
+ *   - Cast-iron carbon graphite sidebar & code consoles (#14181d)
+ *   - Warm anodized titanium light canvas (#f4f5f6) & crisp white work surfaces
+ *   - Precision petrol steel-teal primary (#0d5c6d) with bright teal-400 active dark accents
+ *   - Forge amber brand spark (#f59e0b / #b45309) & semantic status tokens
+ */
+:root {
+  --background: #f4f5f6;
+  --foreground: #14181d;
+  --card: #ffffff;
+  --card-foreground: #14181d;
+  --popover: #ffffff;
+  --popover-foreground: #14181d;
+  --primary: #0d5c6d;
+  --primary-foreground: #ffffff;
+  --secondary: #dceef2;
+  --secondary-foreground: #094552;
+  --muted: #ebeeef;
+  --muted-foreground: #55606e;
+  --accent: #edf6f8;
+  --accent-foreground: #0d5c6d;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #dde2e6;
+  --input: #c8d0d6;
+  --ring: #0d5c6d;
+
+  /* Cast-iron carbon graphite sidebar tokens */
+  --sidebar: #14181d;
+  --sidebar-foreground: #e5e9ed;
+  --sidebar-muted: #8b949e;
+  --sidebar-primary: #14b8a6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #1e242c;
+  --sidebar-accent-foreground: #f8fafc;
+  --sidebar-border: #252c35;
+
+  /* Semantic status tokens */
+  --status-success: #047857;
+  --status-success-bg: #ecfdf5;
+  --status-success-border: #a7f3d0;
+  --status-warning: #b45309;
+  --status-warning-bg: #fffbeb;
+  --status-warning-border: #fde68a;
+  --status-error: #b91c1c;
+  --status-error-bg: #fef2f2;
+  --status-error-border: #fecaca;
+  --status-info: #0d5c6d;
+  --status-info-bg: #edf6f8;
+  --status-info-border: #bae0e8;
+
+  /* Tokens consumed by 21st.dev kit & BlockButton */
+  --bjork-bg: #f4f5f6;
+  --bjork-panel: #ffffff;
+  --bjork-surface: #ffffff;
+  --bjork-surface-hover: #ebeeef;
+  --bjork-surface-active: #dde2e6;
+  --bjork-field: #ffffff;
+  --bjork-field-inset: #ebeeef;
+  --bjork-menu: rgba(255, 255, 255, 0.96);
+  --bjork-border: #dde2e6;
+  --bjork-border-strong: #c8d0d6;
+  --bjork-text: #14181d;
+  --bjork-text-medium: #333c47;
+  --bjork-text-muted: #55606e;
+  --bjork-text-soft: #8b949e;
+  --bjork-text-faint: #c8d0d6;
+  --bjork-accent: #0d5c6d;
+  --bjork-accent-soft: #dceef2;
+  --blk-accent-ink: #0d5c6d;
+  --blk-accent-fill: #0d5c6d;
+  --blk-accent-fill-ink: #ffffff;
+  --blk-success: #047857;
+  --blk-success-soft: #ecfdf5;
+  --blk-warning: #b45309;
+  --blk-warning-soft: #fffbeb;
+  --blk-error: #b91c1c;
+  --blk-error-soft: #fef2f2;
+  --blk-chart-ghost: #8b949e;
+  --bjork-shadow-soft: 0 1px 2px rgba(20, 24, 29, 0.05);
+  --bjork-shadow-surface: 0 1px 3px rgba(20, 24, 29, 0.07), 0 1px 2px rgba(20, 24, 29, 0.04);
+  --bjork-shadow-menu: 0 10px 25px rgba(20, 24, 29, 0.14);
+  --bjork-shadow-inset: inset 0 1px 2px rgba(20, 24, 29, 0.06);
+
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Scoped cast-iron carbon graphite tokens for 21st.dev AnimatedSidebar */
+.fg-sidebar-surface {
+  --background: #14181d;
+  --foreground: #f4f6f8;
+  --muted: #20262f;
+  --muted-foreground: #8b949e;
+  --border: #252c35;
+  --ring: #2dd4bf;
+}

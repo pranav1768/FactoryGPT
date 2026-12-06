@@ -1,0 +1,40 @@
+# Node / Frontend dependencies & build outputs
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+*.local
+.vite/
+npm-debug.log*
+
+# Python bytecode, virtual environments & caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Runtime uploads, generated artifacts & SQLite database files
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
